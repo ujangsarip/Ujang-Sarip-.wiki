@@ -1,3 +1,6 @@
-<h2> Tools yang digunakan Administrasi Jaringan
+Tools yang digunakan Administrasi Jaringan <h2>
 
-1.    Etherman / Etherape
+o Telnet
+o SSH
+o Traceroute
+o Sniffer
