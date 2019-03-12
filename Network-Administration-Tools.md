@@ -13,10 +13,10 @@
    * klik OK
 
 2. Cara Install SSH Serverv di UBUNTU
-  * $ sudo apt-get install ssh
-  * $ sudo nano /etc/ssh/sshd_config
-  * $ sudo /etc/init.d/ssh restart
-  * $ sudo /etc/init.d/ssh status
+  $ sudo apt-get install ssh
+  $ sudo nano /etc/ssh/sshd_config
+  $ sudo /etc/init.d/ssh restart
+  $ sudo /etc/init.d/ssh status
 
 
 
