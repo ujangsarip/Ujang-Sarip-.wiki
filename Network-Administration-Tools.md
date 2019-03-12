@@ -6,4 +6,11 @@
 4. Sniffer <br>
 
 # Installasi Tools
+1. cara mengaktifkan Telnet Pada Windows 10
+   * Pertama-tama kalian buka control panel lalu klik programs
+   * Lalu klik turn windows feature on or off
+   * Kemudian kalian ceklis bagian telnet client
+   * klik OK
+
+
 
