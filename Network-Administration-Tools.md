@@ -15,13 +15,16 @@
 2. Cara Install SSH Serverv di UBUNTU
   * $ sudo apt-get install ssh
   * $ sudo nano /etc/ssh/sshd_config
-  * $ sudo /etc/init.d/ssh restart
-  * $ sudo /etc/init.d/ssh status
+
 
 3. Cara Install Traceroute pada UBUNTU
   * apt-get install traceroute
 
 4. Cara Install Sniffer Pada UBUNTU
   * root@m0nk3y:/# apt-get install ettercap
+
+#Updating installasi dan Pemeriksaan service
+  * $ sudo /etc/init.d/ssh restart
+  * $ sudo /etc/init.d/ssh status
 
 
