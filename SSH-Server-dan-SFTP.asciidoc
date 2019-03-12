@@ -1,1 +1,71 @@
-test
+# Konsep SSH & SFTP
+*SSH adalah aplikasi pengganti remote login seperti telnet, rsh, dan rlogin, yang jauh lebih aman. Dikembangkan pertamakali oleh OpenBSD project dan kemudian versi rilis p (port) di-manage oleh team porting ke sistem operasi lainnya, termasuk sistem operasi Linux. Fungsi utama aplikasi ini adalah untuk mengakses mesin secara remote. 
+
+*SFTP (Secure File Transfer Protocol) adalah proses transfer file menggunakan protokol SSH. Pada sistem operasi windows sangat banyak sekali software yang bisa digunakan untuk proses SFTP, yang paling populer adalah WinSCP dan CoreFTP. Pada tutorial ini saya akan menjelaskan bagai mana cara menginstal aplikasi FTPcube sebagai aplikasi SFTP di linux pada sistem operasi Ubuntu.
+
+# SSH
+ 1.install dulu paket ssh, caranya:
+         .sudo apt-get install ssh
+ket: sebenarnya dengan satu perintah ini ssh sudah jalan, tapi kita coba konfigurasinya
+ 2. buka file sshd_config
+      .sudo nano /etc/ssh/sshd_config
+ 3. cari tulisan
+         .Port 22
+ganti dengan:
+         Port 4114
+ket: ini dimaksudkan agar port ssh kita tidak gampang ditebak orang, anda bisa menggunakan port sesuai kebutuhan anda. port 4114 adalah permisalan saja.
+
+ 4. Kemudian juga cari tulisan:
+       .PermitRootLogin yes
+ganti dengan:
+         .PermitRootLogin no
+Ket: ini agar orang lain tidak bisa connect langsung ke akses root, jadi harus lewat user biasa dulu.
+ 5. Simpan dengan menekan
+         .ctrl+x tekan y kemudian enter
+ 6. restart SSH
+          .sudo /etc/init.d/ssh restart
+
+# FTP
+Download dulu aplikasi FTPcube disini
+
+· ketik perintah 
+        .sudo apt-get install python-pythoncard 
+· ketik perintah 
+         .sudo apt-get install python-paramiko
+· masuk ke direktori tempat anda mendownload aplikasi FTPcube kemudian ketik
+          .tar xvzf ftpcube-0.5.1.tar.gz 
+· kemudian masuk kedirektori ftpcube ketik 
+          .cd ftpcube-0.5.1/
+· install ftpcube dengan mengetik
+          .sudo python setup.py install 
+. setelah proses instalasi selesai untuk memulai memakai aplikasi pada terminal   ketik
+            .ftpcube 
+
+# Testing SSH dan SFTP
+## SSH
+1. coba buka program putty dengan meremote komputer server make port biasa (22), maka     proses remote akan gagal.
+2. coba buka program putty dengan dengan langsung masuk ke rootnya. maka proses juga akan gagal.
+
+## SFTP
+.[root@voip-client ~]# yum install vsftpd
+.[root@voip-client ~]# vim /etc/vsftpd/vsftpd.conf 
+.[root@voip-client ~]# adduser noc 
+.[root@voip-client ~]# passwd noc
+.[root@voip-client ~]# vim /etc/vsftpd/chroot_list 
+.[root@voip-client ~]# service vsftpd restart 
+.[root@voip-client ~]# chkconfig vsftpd on
+.[root@voip-client ~]# getsebool -a | grep ftp
+.[root@voip-client ~]# vi /etc/selinux/config 
+
+## Memberikan ip untuk server FTP 
+#vim /etc/network/interfaces
+ ip
+ netmask
+ dst.
+
+Menguji server ftp 
+#telnet localhost 21
+ kelau pesan yang muncul connected to localhost  server sudah jalan
+ Kalau pesan connection refused   server tidak jalan   
+
+
