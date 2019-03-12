@@ -10,11 +10,11 @@
  8.Management Bandwidth,
 
 # Konfigurasi dan Installasi Proxy Server
- 1. ROUTER
- 2. apt-cdrom add.
- 3. apt-get install squid.
- 4. cp squid.conf  <spasi> squid.back.up.
- 5. nano squid.conf 
+ 1.ROUTER
+ 2.apt-cdrom add.
+ 3.apt-get install squid.
+ 4.cp squid.conf  <spasi> squid.back.up.
+ 5.nano squid.conf 
 
 # Testing Proxy Server
  1.Check whether you are connecting to the internet via a proxy. If yes, remove the proxy.
