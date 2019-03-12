@@ -3,3 +3,19 @@
 Cara kerja dari DNS Server adalah dengan menerjemahkan sebuah nama jaringan komputer ke dalam bentuk IP Address, bisa juga dengan memetakan nama dari jaringan komputer tadi ke dalam alamat IP.
 
 Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client atau revolver mengirimkan sebuah permintaan menuju name servers berbent queries. Name Server sendiri nantinya memproses melalui cara pengecekan menuju local database DNS.
+
+# Instalasi dan konfigurasi DNS Server. 
+ * Pertama masukklah sebagai root lalu install aplikasi bind9.
+ * nano /etc/network/interfaces
+ * Masukkan alamat ip yang ingin anda gunakan sebagai alamat ip DNS server.
+ * /etc/init./d/networking restart
+ * nano /etc/bind/named.conf.default-zones
+ * cp /etc/bind/db.local /etc/bind/db.vgax
+ * tinggal mengecek apakah DNS berhasil disetting menggunakan nslookup
+
+# Testing DNS Server
+ * Caranya : klik Start-Run
+   pada kotak dialog tersebut ketikkan cmd
+ * Maka akan muncul command promt.
+   pada c:\ pompt tersebut ketikkan ipconfig /all
+
