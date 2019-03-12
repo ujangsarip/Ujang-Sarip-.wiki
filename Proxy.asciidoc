@@ -1,1 +1,26 @@
-tets
+# Fungsi proxy
+1.Connection Sharing,
+2.Filtering,
+3.Filter Situs-Situs Terlarang,
+4.Filter Pengguna Internet,
+5.Caching,
+6.Management User’s Authentication,
+7.Management Waktu Akses Internet,
+8.Management Bandwidth,
+
+# Konfigurasi dan Installasi Proxy Server
+1. ROUTER
+2. apt-cdrom add.
+3. apt-get install squid.
+4. cp squid.conf  <spasi> squid.back.up.
+5. nano squid.conf 
+
+# Testing Proxy Server
+1.Check whether you are connecting to the internet via a proxy. If yes, remove the proxy.
+2.Open a new instance of Jmeter.
+3.Open the RecordingTestPlan.jmx in Jmeter.
+4.Right Click on Workbench => Merge=> Select HTTP Proxy Server.jmx.
+5.Click on Thread Group => Summary Report.
+6.Run the Test
+
+
