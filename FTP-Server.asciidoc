@@ -1,1 +1,29 @@
-test
+# Konsep FTP Server
+ ## FTP memiliki konsep bekerja menurut aturan transport TCP dan sangat banyak digunakan dalam jaringan internet.
+
+# Instalasi dan konfigurasi FTP Server
+1. $ tcpdump –i eth0 | grep ftp
+2. buka command prompt
+3. ketikkan  c:\ftp [ipkomputer_server]
+   c:\ftp 10.17.0.195 
+
+# Konfigurasi
+ .$ sudo nano /etc/vsftpd.conf
+  ......  /etc/vsftpd.conf .....
+
+  # Allow anonymous FTP? (Disabled by default).
+  anonymous_enable=NO
+  # Uncomment this to allow local users to log in.
+  local_enable=YES
+ # Uncomment this to enable any form of FTP write command.
+  write_enable=YES
+
+# Testing FTP Server
+ 1.connect to an FTP server.
+ 2.log into the FTP server using your user name and password. Some FTP servers allow for an 'anonymous' sign in.
+ 3.find the file you want to send or receive,
+ 4.transfer the file, and.
+ 5.quit the program to close the connection.
+
+
+
