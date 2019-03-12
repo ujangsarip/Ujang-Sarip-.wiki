@@ -1,1 +1,48 @@
-test
+# Konsep remote connection.
+ 1.Tentukan local ataupun remote server di kedua server.
+ 2.Konfigurasi setiap server untuk akses remote.
+ 3.Pada remote server, tentukan metode untuk pemetaan login dan user ke login dan user milik server.
+ 4.Tentukan pilihan remote untuk pengecekan password. 
+
+# Contoh-contoh remote connection
+ 1.TeamViewer
+ 2.Remote Utilities
+ 3.Ammyy Admin
+ 4.UltraVNC
+ 5.AeroAdmin
+ 6.Windows Remote Desktop
+ 7.RemotePC
+
+# Installasi dan Konfigurasi TELNET
+
+ ## install Telnet
+ 1.Kemudian cek installasi telnet apakah sudah terinstall atau belum
+ 2.Selanjutnya, buka file xinetd.d/telnet. Setelah terbuka, edit “disable = yes” menjadi “disable = no”.
+ 3.Selanjutnya Start Xinetd
+ 4.Kemudian kita buat Xinetd dan Telnet hidup secara otomatis. Jadi ketika Sistem kita restart maka kita tidak perlu        
+ 5. menghidupkannya kembali karena keduanya akan hidup mengikuti Sistem Operasi
+ 6.Buka Firewall Configuration yang berada di direktori “/etc/sysconfig”, . Tambahkan:
+
+  -A INPUT -p tcp -m static –state NEW –dport 23 -j ACCEP
+ 7.Restart file Firewall
+ 8.Sekarang buat user untuk login melalui telnet
+ 9.Buat IP Address Server sesuai dengan jaringan yang digunakan untuk menghubungkan Server dan Client
+ 10.Konfigurasi Telnet Server di CentOS 6.6 telah selesai, sekarang kita konfigurasi Telnet Client di Windows 7
+    *Klik Change adapter Settings
+    *Klik Local Area Network.
+    *ke Control Panel.
+    *Klik Programs
+    *Klik Turn Windows features on or off.
+    *Ceklist 3 features yang ada di kotak merah. Jika telah di ceklist, klik OK
+    *start Wireshark.
+ 11.Masukkan kata kunci Telnet di kotak Filter. Jika kita telah menemukan Protokol Telnet, klik Protokol itu lalu klik kanan, kemudian klik Follow TCP Stream.
+
+
+# Cara Testing TELNET
+Aktifkan Melalui Control Panel
+ 1.Setelah masuk ke Control Panel, silakan pilih menu Uninstall a program.
+ 2.Silakan tunggu beberapa saat, kemudian centang bagian Telnet Client dan klik OK. ... 
+ 3.Silakan buka Command Prompt dengan menekan Windows+R, kemudian ketikkan cmd dan tekan Enter.
+
+
+Senandung Kehidupan
