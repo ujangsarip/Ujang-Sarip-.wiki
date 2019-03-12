@@ -39,10 +39,8 @@
 
 
 # Cara Testing TELNET
-Aktifkan Melalui Control Panel
- 1.Setelah masuk ke Control Panel, silakan pilih menu Uninstall a program.
- 2.Silakan tunggu beberapa saat, kemudian centang bagian Telnet Client dan klik OK. ... 
- 3.Silakan buka Command Prompt dengan menekan Windows+R, kemudian ketikkan cmd dan tekan Enter.
+ ## Aktifkan Melalui Control Panel
+ 1. Setelah masuk ke Control Panel, silakan pilih menu Uninstall a program.
+ 2. Silakan tunggu beberapa saat, kemudian centang bagian Telnet Client dan klik OK.
+ 3. Silakan buka Command Prompt dengan menekan Windows+R, kemudian ketikkan cmd dan tekan Enter.
 
-
-Senandung Kehidupan
